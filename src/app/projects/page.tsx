@@ -33,7 +33,7 @@ export default function ProjectsPage() {
 
         <div className="grid-12 mt-[clamp(2rem,5vw,3rem)]">
           <p className="t-meta col-span-4 md:col-span-3 md:col-start-1">
-            Selected work, 2021—2026
+            Selected work, 2024—2026
           </p>
           <p className="t-lead col-span-4 mt-6 md:col-span-5 md:col-start-8 md:mt-0">
             <span className="font-mono tabular-nums">{total}</span> projects,{" "}

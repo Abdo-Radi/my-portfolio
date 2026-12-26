@@ -19,12 +19,20 @@ export type Language = {
 };
 
 /**
- * Courses and programmes completed, most recent first.
+ * Certifications, courses and programmes completed, most recent first.
  *
  * `proofs` point at the real certificate PDFs in `public/certificates`, so
  * every claim on this page can be opened and checked.
  */
 export const certifications: Certification[] = [
+  {
+    title: "EF SET English Certificate — C1 Advanced (68/100)",
+    issuer: "EF SET",
+    year: "Dec 2026",
+    proofs: [
+      { label: "Certificate", href: "/certificates/ef-set-english-c1.pdf" },
+    ],
+  },
   {
     title:
       "JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, SQL, Spring & Java REST APIs",

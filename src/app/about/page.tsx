@@ -169,14 +169,20 @@ export default function AboutPage() {
                 control. A physics degree from Ain Chock sits under all of it.
               </p>
               <p className="t-body">
-                Now I consult on the factoring platform at Bank of Africa, where
-                the work is Python and PL/SQL automation against real SLAs — and
-                I spend the rest of my time bridging conventional development to
-                AI: Gemini and OpenAI behind real endpoints, RAG architecture
-                for retrieval worth trusting, and n8n agent workflows. Java and
-                Spring Boot on one side, MERN on the other, React Native with
-                Expo and EAS when it has to ship to a phone, TypeScript strict
-                throughout.
+                Now I am at Birdman, sole designer and developer of Yaluoza, a
+                luxury property marketplace for the French market: Next.js and a
+                modular Express API on the web, React Native with Expo and EAS
+                when it has to ship to a phone. Just before it came a contract
+                on the factoring platform at Bank of Africa, where the work was
+                Python and PL/SQL automation against real SLAs.
+              </p>
+              <p className="t-body">
+                Alongside the job I am taking a Master&rsquo;s in Big Data and
+                Cloud Computing at ENSET Mohammedia, and bridging conventional
+                development to AI: Gemini and OpenAI behind real endpoints, RAG
+                architecture for retrieval worth trusting, and n8n agent
+                workflows. Java and Spring Boot on one side, MERN on the other,
+                TypeScript strict throughout.
               </p>
             </div>
           </div>
@@ -286,7 +292,7 @@ export default function AboutPage() {
             className="col-span-4 md:col-span-6"
           />
           <p className="t-meta col-span-4 md:col-span-6 md:text-right">
-            {languages.length} languages / {certifications.length} programmes /{" "}
+            {languages.length} languages / {certifications.length} credentials /{" "}
             {certificateCount} certificates
           </p>
         </div>

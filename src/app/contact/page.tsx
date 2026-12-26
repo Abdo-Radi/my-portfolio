@@ -11,7 +11,10 @@ export const metadata: Metadata = {
   description: `Contact ${siteConfig.name} — ${siteConfig.role}. Email, socials and a short form. Based in ${siteConfig.location}.`,
 };
 
-const ELSEWHERE = [{ label: "LinkedIn", href: siteConfig.socials.linkedin }];
+const ELSEWHERE = [
+  { label: "LinkedIn", href: siteConfig.socials.linkedin },
+  { label: "GitHub", href: siteConfig.socials.github },
+];
 
 /** One meta row: label above value, closed by a hairline. */
 function Row({

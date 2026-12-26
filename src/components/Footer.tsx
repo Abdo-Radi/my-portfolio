@@ -9,7 +9,10 @@ const NAV = [
   { href: "/contact", label: "Contact" },
 ];
 
-const ELSEWHERE = [{ label: "LinkedIn", href: siteConfig.socials.linkedin }];
+const ELSEWHERE = [
+  { label: "LinkedIn", href: siteConfig.socials.linkedin },
+  { label: "GitHub", href: siteConfig.socials.github },
+];
 
 /**
  * Server component on purpose: the year is stamped on the server, so there is

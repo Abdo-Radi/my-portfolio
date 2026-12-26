@@ -17,14 +17,14 @@ export type ExperienceItem = {
  */
 export const experience: ExperienceItem[] = [
   {
-    role: "Senior Full-Stack Developer",
+    role: "Full-Stack Designer & Developer — Web, Mobile & AI",
     organization: "Birdman",
     period: "May 2026 — Present",
     kind: "work",
     description:
-      "Lead developer on Yaluoza — a French marketplace for selling luxury property directly, without an agency.",
+      "Sole designer and developer of Yaluoza — a French marketplace for selling luxury property directly, without an agency.",
     highlights: [
-      "Lead developer on Yaluoza, a French luxury-property marketplace — Next.js 16, Express and PostgreSQL, containerised end to end.",
+      "Sole designer and developer of Yaluoza, a French luxury-property marketplace — Next.js 16, Express and PostgreSQL, containerised end to end.",
       "Loaded 190,000 official sale records into PostGIS, pricing property street by street and serving map search as one indexed query.",
       "Cut the API into 22 route-service-data modules and hardened 90+ endpoints with Zod validation, argon2 hashing and JWT sessions.",
       "Wired AI into the listing pipeline for generated copy and photo enhancement, then took the product to iOS and Android with React Native, Expo and EAS.",
@@ -32,16 +32,25 @@ export const experience: ExperienceItem[] = [
     links: [{ label: "Live site", href: "https://yaluoza.com" }],
   },
   {
-    role: "Application Support & Automation Consultant",
+    role: "Master's in Computer Engineering — Big Data & Cloud Computing",
+    organization: "ENSET Mohammedia",
+    period: "2026 — 2028",
+    kind: "education",
+    description:
+      "Postgraduate degree in big data and cloud computing, taken alongside full-time work.",
+    highlights: ["In progress, alongside full-time work at Birdman."],
+  },
+  {
+    role: "Application Support & Automation Contractor",
     organization: "Bank of Africa (via Procheck)",
-    period: "Feb — Avr 2026",
+    period: "Feb — Apr 2026",
     kind: "work",
     description:
       "External contractor on the factoring platform — keeping the business tools running and automating the data flows around them.",
     highlights: [
-      "Automate factoring data flows with Python and Batch scripting, replacing manual handling.",
-      "Diagnose and resolve production incidents against SLAs, querying PL/SQL directly.",
-      "Maintain servers, network cabling, and the data-transfer interfaces between systems.",
+      "Automated factoring data flows with Python and Batch scripting, replacing manual handling.",
+      "Diagnosed and resolved production incidents against SLAs, querying PL/SQL directly.",
+      "Maintained Windows servers and optimised the data-transfer interfaces between systems.",
     ],
   },
   {

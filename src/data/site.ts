@@ -10,8 +10,8 @@ import { clientEnv } from "@/lib/env";
 export const siteConfig = {
   name: "Abdellah Radi",
   role: "Full-Stack Developer",
-  /** The long-form title, as it reads on the CV. */
-  specialism: "Java Spring · Angular · MERN · React Native · AI & Automation",
+  /** The stack line under the title on the CV. */
+  specialism: "Next.js · Node.js · React Native · AI",
   tagline:
     "I build enterprise applications with Java, Spring Boot and the MERN stack, take them to iOS and Android with React Native — and wire AI into the workflows around them.",
   description:
@@ -26,6 +26,7 @@ export const siteConfig = {
   resumeUrl: "/resume.pdf",
   socials: {
     linkedin: "https://www.linkedin.com/in/abdellah-radi/",
+    github: "https://github.com/Abdo-Radi",
   },
 } as const;
 

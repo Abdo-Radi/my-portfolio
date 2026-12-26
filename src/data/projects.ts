@@ -72,7 +72,7 @@ export const projects: Project[] = [
     slug: "factoring-flow-automation",
     title: "Factoring Flow Automation",
     description:
-      "Automation of factoring data flows for a banking client. Python and Batch scripts replaced manual handling, PL/SQL queries drive incident diagnosis against SLAs, and the data-transfer interfaces between systems are maintained alongside the servers they run on.",
+      "Automation of factoring data flows for a banking client. Python and Batch scripts replaced manual handling, PL/SQL queries drove incident diagnosis against SLAs, and the data-transfer interfaces between systems were maintained alongside the servers they run on.",
     tags: ["Python", "PL/SQL", "Batch", "Windows Server"],
     diagram: "factoring-flow",
     featured: true,
